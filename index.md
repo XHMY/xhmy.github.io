@@ -2,7 +2,7 @@
 layout: default
 ---
 
-Hi! I'm Yifan Zeng and my name in Chinese is 曾一凡. I'm a fourth-year Computer Science Ph.D. student at **Oregon State University**, advised by [Huazheng Wang](https://huazhengwang.github.io/).
+Hi! I'm Yifan Zeng and my name in Chinese is 曾一凡. I'm a fourth-year Computer Science Ph.D. candidate at **Oregon State University**, advised by [Huazheng Wang](https://huazhengwang.github.io/).
 
 My research is on **reinforcement learning for LLM agents**: training multi-turn, tool-using agents with online RL (GRPO/PPO on [verl](https://github.com/volcengine/verl)), understanding when RL helps **multi-agent LLM workflows**, and making agents and LLM rankers robust.
 
