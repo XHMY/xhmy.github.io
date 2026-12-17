@@ -13,6 +13,7 @@ In summer 2026 I was a *Research Scientist Intern* at **Adobe**, where I built S
 ## News
 
 <ul class="news-list">
+  <li><span class="news-date">2026-12</span> <span class="news-text">Paper accepted at ICLR 2027: <em>When Does Multi-Agent RL Improve LLM Workflows?</em></span></li>
   <li><span class="news-date">2026-09</span> <span class="news-text">Paper accepted at NeurIPS 2026: <em>Who&amp;When Pro</em>, on attributing failures in AI agents.</span></li>
   <li><span class="news-date">2026-06</span> <span class="news-text">Joined <strong>Adobe</strong> as a Research Scientist Intern, working on agent skill libraries (SkillSaw, under review).</span></li>
   <li><span class="news-date">2026-05</span> <span class="news-text">New preprint: <em>When Does Multi-Agent RL Improve LLM Workflows?</em></span></li>
