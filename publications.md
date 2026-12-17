@@ -53,7 +53,7 @@
 
 ## When Does Multi-Agent RL Improve LLM Workflows? Workflow, Scale, and Policy-Sharing Tradeoffs
 - Authors: **Yifan Zeng**, Yiran Wu, Yaolun Zhang, Wentian Zhao, Kun Wan, Qingyun Wu, Huazheng Wang
-- Venue: Preprint
+- Venue: ICLR 2027
 - Info: arXiv:2605.24202
 - Year: 2026
 - Selected: yes
